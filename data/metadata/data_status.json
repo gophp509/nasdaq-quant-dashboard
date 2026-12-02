@@ -1,10 +1,10 @@
 {
-  "last_update": "2026-12-01 20:24:03",
+  "last_update": "2026-12-02 17:54:37",
   "source": "Nasdaq Official",
-  "last_trading_day": "2026-11-30",
-  "ixic_records": 4308,
-  "ixic_last_trading_day": "2026-11-30",
-  "ndx_records": 4308,
-  "ndx_last_trading_day": "2026-11-30",
+  "last_trading_day": "2026-12-01",
+  "ixic_records": 4309,
+  "ixic_last_trading_day": "2026-12-01",
+  "ndx_records": 4309,
+  "ndx_last_trading_day": "2026-12-01",
   "errors": []
 }
