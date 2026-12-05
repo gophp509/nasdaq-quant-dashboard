@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T03:54:28.189229+00:00",
+  "generated_at": "2026-12-05T08:48:39.934960+00:00",
   "data_start": "2010-01-01",
-  "data_end": "2026-12-03",
+  "data_end": "2026-12-04",
   "selected_symbols": [
     "IXIC",
     "NDX"
   ],
   "data_status": {
-    "last_update": "2026-12-05 03:54:26",
+    "last_update": "2026-12-05 08:48:36",
     "source": "Nasdaq Official",
-    "last_trading_day": "2026-12-03",
-    "ixic_records": 4311,
-    "ixic_last_trading_day": "2026-12-03",
+    "last_trading_day": "2026-12-04",
+    "ixic_records": 4312,
+    "ixic_last_trading_day": "2026-12-04",
     "ndx_records": 4311,
     "ndx_last_trading_day": "2026-12-03",
     "errors": []
@@ -33,98 +33,98 @@
       "download_status": "cache_hit",
       "cache_path": "data/raw/IXIC.csv",
       "cache_start": "2010-01-01",
-      "latest_date": "2026-12-03",
-      "cache_age_days": 2,
-      "latest_close": 24773.02,
+      "latest_date": "2026-12-04",
+      "cache_age_days": 1,
+      "latest_close": 24186.78,
       "latest_indicators": {
-        "MA20": 24461.331,
-        "MA50": 25751.2434,
-        "MA200": 25214.29035,
-        "EMA20": 24623.744425,
-        "EMA50": 25292.965556,
-        "RSI14": 49.522224,
-        "MACD": -353.003474,
-        "MACD_signal": -499.823677,
-        "MACD_hist": 146.820204,
-        "BB_mid": 24461.331,
-        "BB_upper": 25828.541696,
-        "BB_lower": 23094.120304
+        "MA20": 24454.92,
+        "MA50": 25696.1916,
+        "MA200": 25221.8106,
+        "EMA20": 24582.128766,
+        "EMA50": 25249.585731,
+        "RSI14": 44.42668,
+        "MACD": -347.158379,
+        "MACD_signal": -469.290618,
+        "MACD_hist": 122.132239,
+        "BB_mid": 24454.92,
+        "BB_upper": 25826.216171,
+        "BB_lower": 23083.623829
       },
       "trend": {
         "long_term_trend": "bearish",
         "mid_term_trend": "bearish",
         "short_term_momentum": "neutral",
         "trend_score": -3,
-        "price_vs_ma200_pct": -0.017501,
-        "ma20_vs_ma50_pct": -0.050091,
-        "return_20d": -0.037437,
-        "reason": "close below MA200; MA20 below MA50; 20d return -3.74%; RSI 49.5"
+        "price_vs_ma200_pct": -0.041037,
+        "ma20_vs_ma50_pct": -0.048306,
+        "return_20d": -0.005273,
+        "reason": "close below MA200; MA20 below MA50; 20d return -0.53%; RSI 44.4"
       },
       "risk": {
-        "annualized_volatility": 0.204698,
+        "annualized_volatility": 0.204759,
         "max_drawdown": -0.363953,
-        "var_95": -0.020649,
-        "var_99": -0.037361,
+        "var_95": -0.020673,
+        "var_99": -0.03736,
         "risk_score": 3,
-        "reason": "annual vol 20.47%; max drawdown -36.40%; daily VaR95 -2.06%"
+        "reason": "annual vol 20.48%; max drawdown -36.40%; daily VaR95 -2.07%"
       },
       "monte_carlo": {
         "days": 60,
         "paths": 5000,
-        "p10": 21206.527541,
-        "p50": 25157.967182,
-        "p90": 29044.704811,
-        "expected_return_low": -0.143967,
-        "expected_return_mid": 0.015539,
-        "expected_return_high": 0.172433,
-        "probability_up": 0.5488,
+        "p10": 20784.298639,
+        "p50": 24468.06421,
+        "p90": 28317.176835,
+        "expected_return_low": -0.140675,
+        "expected_return_mid": 0.01163,
+        "expected_return_high": 0.170771,
+        "probability_up": 0.5456,
         "probability_table": [
           {
             "horizon": "未来60天",
             "scenario": "上涨 > 10%",
-            "probability": 0.2414
+            "probability": 0.2274
           },
           {
             "horizon": "未来60天",
             "scenario": "上涨 0~10%",
-            "probability": 0.3074
+            "probability": 0.3182
           },
           {
             "horizon": "未来60天",
             "scenario": "下跌 0~5%",
-            "probability": 0.1522
+            "probability": 0.161
           },
           {
             "horizon": "未来60天",
             "scenario": "下跌 5~10%",
-            "probability": 0.1274
+            "probability": 0.1222
           },
           {
             "horizon": "未来60天",
             "scenario": "下跌 > 10%",
-            "probability": 0.1716
+            "probability": 0.1712
           }
         ],
         "current_regime": "bear",
         "bull_daily_mean": 0.001104,
-        "bear_daily_mean": -0.001393,
+        "bear_daily_mean": -0.001423,
         "bull_to_bull_prob": 0.985456,
-        "bear_to_bear_prob": 0.93531,
+        "bear_to_bear_prob": 0.935397,
         "reason": "regime starts bear; MA200 split with bull stay 98.5%, bear stay 93.5%"
       },
       "ai_cycle": {
-        "score": 28.29,
+        "score": 28.21,
         "stage": "中期",
         "components": {
           "ma200_deviation": 0,
-          "monte_carlo": 13.72,
+          "monte_carlo": 13.64,
           "volatility": 11.7,
           "drawdown_risk": 2.87,
           "price_extension": 0
         }
       },
       "chart_path": "outputs/charts/IXIC.png",
-      "reason": "trend_score -3 from MA/RSI/MACD; risk: annual vol 20.47%; max drawdown -36.40%; daily VaR95 -2.06%; MC uses bear regime"
+      "reason": "trend_score -3 from MA/RSI/MACD; risk: annual vol 20.48%; max drawdown -36.40%; daily VaR95 -2.07%; MC uses bear regime"
     },
     "NDX": {
       "ticker": "^NDX",
@@ -243,17 +243,17 @@
   },
   "market_health": {
     "current": {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "trend_score": 2.0,
       "risk_score": 5.0,
-      "mc_up_probability": 0.5545,
-      "ai_cycle_score": 28.68
+      "mc_up_probability": 0.5529,
+      "ai_cycle_score": 28.64
     },
     "changes_30d": {
       "trend_score": -4.5,
       "risk_score": 0.0,
-      "mc_up_probability": -0.1331,
-      "ai_cycle_score": -10.3
+      "mc_up_probability": -0.1347,
+      "ai_cycle_score": -10.34
     },
     "statuses": {
       "trend_strength": "减弱中",
@@ -262,15 +262,15 @@
       "ai_cycle": "中期"
     },
     "ai_cycle": {
-      "score": 28.68,
+      "score": 28.64,
       "stage": "中期",
       "symbols": {
         "IXIC": {
-          "score": 28.29,
+          "score": 28.21,
           "stage": "中期",
           "components": {
             "ma200_deviation": 0,
-            "monte_carlo": 13.72,
+            "monte_carlo": 13.64,
             "volatility": 11.7,
             "drawdown_risk": 2.87,
             "price_extension": 0
@@ -296,13 +296,6 @@
       "reason": "no persistent multi-factor deterioration"
     },
     "history_90d": [
-      {
-        "date": "2026-07-27",
-        "trend_score": 4.5,
-        "risk_score": 5.0,
-        "mc_up_probability": 0.6927,
-        "ai_cycle_score": 37.51
-      },
       {
         "date": "2026-07-28",
         "trend_score": 4.0,
@@ -925,6 +918,13 @@
         "risk_score": 5.0,
         "mc_up_probability": 0.5545,
         "ai_cycle_score": 28.68
+      },
+      {
+        "date": "2026-12-04",
+        "trend_score": 2.0,
+        "risk_score": 5.0,
+        "mc_up_probability": 0.5529,
+        "ai_cycle_score": 28.64
       }
     ],
     "reason": "computed during analyze.py from summary aggregates; dashboard only displays these values"
