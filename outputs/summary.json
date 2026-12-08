@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:55:35.033271+00:00",
+  "generated_at": "2026-12-08T11:40:14.036416+00:00",
   "data_start": "2010-01-01",
   "data_end": "2026-12-07",
   "selected_symbols": [
@@ -7,7 +7,7 @@
     "NDX"
   ],
   "data_status": {
-    "last_update": "2026-12-08 07:55:33",
+    "last_update": "2026-12-08 11:40:09",
     "source": "Nasdaq Official",
     "last_trading_day": "2026-12-07",
     "ixic_records": 4313,
@@ -250,10 +250,10 @@
       "ai_cycle_score": 28.66
     },
     "changes_30d": {
-      "trend_score": -4.5,
+      "trend_score": -4.0,
       "risk_score": 0.0,
-      "mc_up_probability": -0.1335,
-      "ai_cycle_score": -9.37
+      "mc_up_probability": -0.1339,
+      "ai_cycle_score": -7.5
     },
     "statuses": {
       "trend_strength": "减弱中",
