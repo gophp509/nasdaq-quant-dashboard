@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:05:36.121565+00:00",
+  "generated_at": "2026-12-16T13:57:21.446849+00:00",
   "data_start": "2010-01-01",
   "data_end": "2026-12-15",
   "selected_symbols": [
@@ -7,7 +7,7 @@
     "NDX"
   ],
   "data_status": {
-    "last_update": "2026-12-16 12:05:33",
+    "last_update": "2026-12-16 13:57:18",
     "source": "Nasdaq Official",
     "last_trading_day": "2026-12-15",
     "ixic_records": 4319,
