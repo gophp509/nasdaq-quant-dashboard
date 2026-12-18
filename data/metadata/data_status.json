@@ -1,10 +1,13 @@
 {
-  "last_update": "2026-12-17 09:15:10",
+  "last_update": "2026-12-18 01:50:39",
   "source": "Nasdaq Official",
   "last_trading_day": "2026-12-16",
   "ixic_records": 4320,
   "ixic_last_trading_day": "2026-12-16",
   "ndx_records": 4320,
   "ndx_last_trading_day": "2026-12-16",
-  "errors": []
+  "errors": [
+    "IXIC: TimeoutError: The read operation timed out",
+    "NDX: TimeoutError: The read operation timed out"
+  ]
 }

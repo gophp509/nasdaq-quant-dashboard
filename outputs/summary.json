@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:15:13.616059+00:00",
+  "generated_at": "2026-12-18T01:50:41.234790+00:00",
   "data_start": "2010-01-01",
   "data_end": "2026-12-16",
   "selected_symbols": [
@@ -7,14 +7,17 @@
     "NDX"
   ],
   "data_status": {
-    "last_update": "2026-12-17 09:15:10",
+    "last_update": "2026-12-18 01:50:39",
     "source": "Nasdaq Official",
     "last_trading_day": "2026-12-16",
     "ixic_records": 4320,
     "ixic_last_trading_day": "2026-12-16",
     "ndx_records": 4320,
     "ndx_last_trading_day": "2026-12-16",
-    "errors": []
+    "errors": [
+      "IXIC: TimeoutError: The read operation timed out",
+      "NDX: TimeoutError: The read operation timed out"
+    ]
   },
   "comparison": {
     "ndx_vs_ixic_return_20d": 0.008424,
@@ -34,7 +37,7 @@
       "cache_path": "data/raw/IXIC.csv",
       "cache_start": "2010-01-01",
       "latest_date": "2026-12-16",
-      "cache_age_days": 1,
+      "cache_age_days": 2,
       "latest_close": 23448.5,
       "latest_indicators": {
         "MA20": 23904.739,
@@ -133,7 +136,7 @@
       "cache_path": "data/raw/NDX.csv",
       "cache_start": "2010-01-01",
       "latest_date": "2026-12-16",
-      "cache_age_days": 1,
+      "cache_age_days": 2,
       "latest_close": 26252.68,
       "latest_indicators": {
         "MA20": 26554.1375,
