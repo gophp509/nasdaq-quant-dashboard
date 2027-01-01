@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:11:29.783715+00:00",
+  "generated_at": "2027-01-01T03:22:20.421047+00:00",
   "data_start": "2010-01-01",
   "data_end": "2026-12-16",
   "selected_symbols": [
@@ -7,7 +7,7 @@
     "NDX"
   ],
   "data_status": {
-    "last_update": "2026-12-31 10:11:26",
+    "last_update": "2027-01-01 03:22:17",
     "source": "Nasdaq Official",
     "last_trading_day": "2026-12-16",
     "ixic_records": 4320,
@@ -37,7 +37,7 @@
       "cache_path": "data/raw/IXIC.csv",
       "cache_start": "2010-01-01",
       "latest_date": "2026-12-16",
-      "cache_age_days": 15,
+      "cache_age_days": 16,
       "latest_close": 23448.5,
       "latest_indicators": {
         "MA20": 23904.739,
@@ -136,7 +136,7 @@
       "cache_path": "data/raw/NDX.csv",
       "cache_start": "2010-01-01",
       "latest_date": "2026-12-16",
-      "cache_age_days": 15,
+      "cache_age_days": 16,
       "latest_close": 26252.68,
       "latest_indicators": {
         "MA20": 26554.1375,
